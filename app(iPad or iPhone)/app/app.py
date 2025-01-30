@@ -1,3 +1,4 @@
+import utils.session
 from flask import Flask, render_template, request, jsonify
 from threading import Thread
 from selenium import webdriver
